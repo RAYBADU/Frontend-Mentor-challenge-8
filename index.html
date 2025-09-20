@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Frontend Mentor | Fylo landing page with dark theme and features grid
+    </title>
+    <link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-[hsl(217,28%,15%)]">
+    <nav class="flex justify-between py-5 px-8 hover:text-white">
+      <div class="logo">
+        <img src="logo.svg" alt="" class="max-sm:w-20 w-30" />
+      </div>
+      <ul class="flex text-white max-sm:space-x-2 space-x-8">
+        <li>
+          <a
+            href="#"
+            class="cursor-pointer text-gray-300 hover:text-white hover:underline"
+            >Features</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="cursor-pointer text-gray-300 hover:text-white hover:underline"
+            >Team</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="cursor-pointer text-gray-300 hover:text-white hover:underline"
+            >Sign in</a
+          >
+        </li>
+      </ul>
+    </nav>
+    <!-- First Section -->
+    <section class="mt-15 grid place-items-center text-white pb-5">
+      <img src="illustration-intro.png" alt="" class="w-150" />
+      <p class="text-3xl text-center font-bold font-[poppins]">
+        All your files in one secure location, <br />
+        accessible anywhere.
+      </p>
+      <p class="mt-8 px-5 text-center">
+        Fylo stores all your most important files in one secure location. Access
+        them wherever <br />
+        you need, share and collaborate with friends family, and co-workers.
+      </p>
+      <button
+        class="mt-8 bg-gradient-to-l from-[hsl(198,60%,50%)] to-[hsl(176,68%,64%)] p-2 px-15 rounded-full cursor-pointer hover:opacity-[0.8]"
+      >
+        Get Started
+      </button>
+    </section>
+    <img
+      src="bg-curvy-desktop.svg"
+      alt=""
+      class="absolute z-[-1] top-150 h-80 w-full"
+    />
+
+    <!-- Second Section -->
+    <section class="bg-[hsl(218,28%,13%)] mt-20 px-5 py-10">
+      <div
+        class="container grid gap-5 md:grid-cols-2 place-items-center text-center"
+      >
+        <div class="card max-w-md p-5">
+          <img src="icon-access-anywhere.svg" alt="" class="mx-auto" />
+          <p class="mt-5 text-xl font-bold text-white">
+            Access your files, anywhere
+          </p>
+          <p class="mt-2 text-gray-200 leading-relaxed">
+            The ability to use a smartphone, tablet, or computer to access your
+            account means your files follow you everywhere.
+          </p>
+        </div>
+
+        <div class="card max-w-md text-center p-5">
+          <img src="icon-security.svg" alt="" class="mx-auto" />
+          <p class="mt-5 text-xl font-bold text-white">
+            Security you can trust
+          </p>
+          <p class="mt-2 text-gray-200">
+            2-factor authentication and user-controlled encryption are just a
+            couple of the security features we allow to help secure your files..
+          </p>
+        </div>
+
+        <div class="card max-w-md text-center p-5">
+          <img src="icon-collaboration.svg" alt="" class="mx-auto" />
+          <p class="mt-5 text-xl font-bold text-white">
+            Real-time collaboration
+          </p>
+          <p class="mt-2 text-gray-200">
+            Securely share files and folders with friends, family and colleagues
+            for live collaboration. No email attachments required.
+          </p>
+        </div>
+
+        <div class="card max-w-md text-center p-5">
+          <img src="icon-any-file.svg" alt="" class="mx-auto" />
+          <p class="mt-5 text-xl font-bold text-white">
+            Store any type of file
+          </p>
+          <p class="mt-2 text-gray-200">
+            Whether you're sharing holidays photos or work documents, Fylo has
+            you covered allowing for all file types to be securely stored and
+            shared.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Third Section -->
+    <section class="bg-[hsl(218,28%,13%)] py-8">
+      <div
+        class="container mx-auto grid place-items-center md:grid-cols-2 px-10"
+      >
+        <img src="illustration-stay-productive.png" alt="" class="w-150" />
+
+        <div class="typo">
+          <p class="text-white text-3xl font-bold">
+            Stay productive, wherever you are
+          </p>
+          <p class="text-gray-200 mt-5">
+            Never let location be an issue when accessing your files. Fylo has
+            you covered for all of your file storage needs.
+          </p>
+          <p class="mt-5 text-gray-200">
+            Securely share files and folders with friends, family and colleagues
+            for live collaboration. No email attachments required.
+          </p>
+          <p
+            class="mt-5 text-[hsl(176,68%,64%)] underline cursor-pointer hover:text-white"
+          >
+            See how Flyo works
+            <img src="icon-arrow.svg" alt="" class="inline" />
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Fourth Section -->
+    <section class="bg-[hsl(217,28%,15%)] px- py-10 pb-30">
+      <img src="bg-quotes.png" alt="" class="w-10" />
+
+      <div
+        class="container mx-auto grid md:grid-cols-3 justify-items-center gap-5"
+      >
+        <div
+          class="card max-w-md bg-[#21293c] p-10 rounded-md text-white shadow-xl"
+        >
+          <p>
+            Fylo has improved our team productivity by an order of magnitude.
+            Since making the switch our team has become a well-oiled
+            collaboration machine.
+          </p>
+          <div class="info flex gap-4 items-center">
+            <img src="profile-1.jpg" alt="" class="size-12 rounded-full mt-3" />
+            <div class="typo">
+              <p class="font-bold">Satish Patel</p>
+              <p class="text-gray-300">Founder & CEO, Huddle</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card max-w-md bg-[#21293c] p-10 rounded-md text-white shadow-xl"
+        >
+          <p>
+            Fylo has improved our team productivity by an order of magnitude.
+            Since making the switch our team has become a well-oiled
+            collaboration machine.
+          </p>
+          <div class="info flex gap-4 items-center">
+            <img src="profile-2.jpg" alt="" class="size-12 rounded-full mt-3" />
+            <div class="typo">
+              <p class="font-bold">Bruce McKenzie</p>
+              <p class="text-gray-300">Founder & CEO, Huddle</p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="card max-w-md bg-[#21293c] p-10 rounded-md text-white shadow-xl"
+        >
+          <p>
+            Fylo has improved our team productivity by an order of magnitude.
+            Since making the switch our team has become a well-oiled
+            collaboration machine.
+          </p>
+          <div class="info flex gap-4 items-center mt-5">
+            <img src="profile-3.jpg" alt="" class="size-12 rounded-full mt-5" />
+            <div class="typo">
+              <p class="font-bold">Iva Boyd</p>
+              <p class="text-gray-300">Founder & CEO, Huddle</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fifth section -->
+    <section class="bg-[hsl(217,28%,15%)] flex justify-center py-4">
+      <div
+        class="card sm:w-100 md:w-200 bg-[#21293c] p-10 rounded-md text-white shadow-2xl"
+      >
+        <p class="text-white text-3xl text-center font-bold">
+          Get early access today
+        </p>
+        <p class="text-gray-200 mt-4">
+          It only takes a minute to sign up and our free starter tier is
+          extremely generous. If you have any questions, our support team would
+          be happy to help you.
+        </p>
+        <!-- input and button -->
+        <div class="container sm:block md:flex justify-between">
+          <input
+            required
+            type="email"
+            name=""
+            id="input"
+            class="bg-white w-full h-12 text-gray-700 mt-8 px-10 py rounded-full outline-none"
+            placeholder="email@example.com"
+          />
+
+          <button
+            id="get-started-btn"
+            type="submit"
+            class="mt-8 bg-gradient-to-l from-[hsl(198,60%,50%)] to-[hsl(176,68%,64%)] py-3 w-full rounded-full cursor-pointer hover:opacity-[0.8]"
+          >
+            Get Started For Free
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer
+      class="bg-[hsl(216,53%,9%)] pt-5 px-4 sm:block md:flex justify-between pb-5 px-20 max-sm:px-5 mx-auto"
+    >
+      <div class="logo px-3">
+        <img src="logo.svg" alt="" class="w-30" />
+        <div class="container flex justify-center items-center space-x-4">
+          <img src="icon-location.svg" alt="" class="mt-6" />
+          <p class="text-white mt-5">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua
+          </p>
+        </div>
+      </div>
+
+      <div class="container px-3 mt-10">
+        <img src="icon-phone.svg" alt="" class="inline" />
+        <p class="text-white inline px-2">+1-543-123-4567</p>
+        <img src="icon-email.svg" alt="" class="mt-4" />
+        <p class="text-white">example@fylo.com</p>
+      </div>
+
+      <div class="container mt-10">
+        <ul class="text-white mt-4">
+          <li><a href="">About Us</a></li>
+          <li><a href="">Jobs</a></li>
+          <li><a href="">Press </a></li>
+          <li><a href="">Blog </a></li>
+        </ul>
+      </div>
+
+      <div class="container mt-10">
+        <ul class="text-white mt-4">
+          <li><a href="">Contact Us</a></li>
+          <li><a href="">Terms</a></li>
+          <li><a href="">Privacy </a></li>
+        </ul>
+      </div>
+
+      <div class="container flex gap-4 mt-15 text-white md:text-left text-2xl">
+        <i
+          class="fa-brands fa-facebook hover:text-[hsl(176,68%,64%)] cursor-pointer"
+        ></i>
+        <i
+          class="fa-brands fa-twitter hover:text-[hsl(176,68%,64%)] cursor-pointer"
+        ></i>
+        <i
+          class="fa-brands fa-instagram hover:text-[hsl(176,68%,64%)] cursor-pointer"
+        ></i>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
